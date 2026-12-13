@@ -1,0 +1,33 @@
+AI Dev Center — Software License Notice
+Copyright (c) 2026 exprtLabs (https://exprtlabs.ai). All rights reserved.
+
+AI Dev Center is proprietary software published by exprtLabs.
+
+1. Permitted Use
+   If you have been granted access to AI Dev Center (including during Closed
+   Beta), you may download, install, and use the application on macOS devices
+   you own or control for your personal or internal software development work.
+   You may also run the public installer script (`install-macos.sh`) and read
+   the public documentation in this repository to install and use the app.
+
+2. Ownership
+   - AI Dev Center: exprtLabs owns all rights, title, and interest in AI Dev
+     Center, its compiled binaries, documentation, and trademarks.
+   - Your Work: You keep full ownership of your source code, repositories, and
+     project files.
+
+3. Basic Boundaries
+   Please do not redistribute, resell, or publicly mirror the compiled app
+   binaries, remove copyright notices, or bypass access controls. Reverse
+   engineering is prohibited except where permitted by applicable law.
+
+4. Third-Party Components
+   AI Dev Center may include or work alongside third-party open-source
+   libraries and tools, which remain governed by their own licenses.
+
+5. Pre-Release & Disclaimer
+   AI Dev Center is provided "as is", without warranties of any kind, express
+   or implied. To the fullest extent permitted by law, exprtLabs is not liable
+   for any damages or loss of data arising from use of the software.
+
+Questions or licensing inquiries: contact@exprtlabs.ai · https://exprtlabs.ai
