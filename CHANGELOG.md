@@ -14,6 +14,8 @@ Unified Plans, Sprints & Tasks workspaces with instant cold opens, smarter proje
 - **Automatic background update checks & topbar badge**: Checks silently after launch and every 6 hours, showing a subtle update pill with one-click signed installation when a newer build is ready.
 - **Top-right user profile badge & account menu**: Quickly switch theme, language, keyboard shortcuts, or accounts and sign out from one clean top-right menu.
 - **Lifecycle AI gate & spend controls**: Choose Advisory, Enforced, or Off for automated plan/sprint checks, override blocks in one click, and cap daily AI spending.
+- **One-click redacted diagnostic export for bug reports**: Bundle scrubbed logs, app version, and environment details into a shareable diagnostic archive so reporting issues is fast and safe.
+- **Clearer Project sidebar, highlighted Success Criteria & setup attention badges**: Refreshed sidebar hierarchy, scannable Success Criteria cards, and clear setup badges so you can see what needs attention at a glance.
 
 ### Turned on by default
 
@@ -32,6 +34,8 @@ Unified Plans, Sprints & Tasks workspaces with instant cold opens, smarter proje
 - **Reliable Truth Verify Now action**: Manual fact verification now clears prior stop-guards, shows live verification progress, and reports clear errors instead of stalling silently.
 - **Roomier agent write limits & automatic plugin upgrade sync**: Relaxed title, detail, anchor, and note limits for coding agents and fixed automatic plugin and harness syncing across app upgrades.
 - **Smaller macOS DMG & macOS 14+ compatibility**: Switched macOS DMG builds to ULFO compression and targeted macOS 14.0+ on both the app and CLI binaries for broad Sonoma/Sequoia compatibility.
+- **Hardened Claude Question Judge prompt template & verdict parser**: Tightened the Question Judge prompt template and verdict parsing so responses stay structured and reliable under varied model outputs.
+- **Sandboxed asset viewer, hardened security & agent hooks, and native macOS notifications**: Isolated asset previews inside a strict sandbox, hardened agent work-gate and stop hooks, and switched macOS desktop alerts to native notifications.
 
 ## [v0.1.0-beta.1] - 2026-12-13
 
