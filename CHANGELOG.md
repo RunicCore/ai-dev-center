@@ -1,5 +1,21 @@
 # Changelog
 
+## [v0.1.0-beta.3] - 2026-12-20
+
+**Separate Audits & Feedback, automatic knowledge upkeep, and self-healing AI jobs**
+
+Separates automated project audits from your explicit feedback with inline triage, keeps facts, backlog priorities, and dictionary terms fresh automatically, and makes background AI jobs recover cleanly from provider errors without getting stuck.
+
+### Highlights
+
+- **Separate Audits and Feedback with inline triage**: Automated project audits now live in their own Audits tab inside Findings, keeping Feedback focused on your own notes, with inline triage actions and one-click fix tasks.
+- **Automatic project knowledge and backlog upkeep**: Keeps verified facts, architecture maps, protected tests, and backlog priorities up to date in the background, adds one-click review banners for proposed Dictionary terms, and verifies completed tasks and sprints before closing.
+- **Self-healing background AI jobs**: Background AI jobs now isolate failing items, recover automatically from temporary provider or region errors, and resume cleanly after app updates, with clearer status in Health and Settings.
+
+### Fixes
+
+- **Smoother desktop responsiveness, Dictionary details, and multi-agent setups**: Improved overall desktop responsiveness and stability, fixed component details on Dictionary terms, made AI engine status more accurate, and aligned built-in agent setups for Antigravity, Cursor, and Codex across macOS and Linux.
+
 ## [v0.1.0-beta.2] - 2026-12-17
 
 **Work 360°, instant navigation, Project Intelligence, and automatic updates**
@@ -9,7 +25,7 @@ Unified Plans, Sprints & Tasks workspaces with instant cold opens, smarter proje
 ### Highlights
 
 - **Work 360° unified Plans, Sprints & Tasks workspaces**: Navigate effortlessly across active plans, sprint boards, backlog lanes, a Docked Task Inspector drawer, and full-page Task Lineage without losing detail.
-- **Zero-caching cold-open speed & instant macOS clicks**: Cut Sprints cold-open payload by 92% (11.5x faster), removed pre-commit redirect hangs, and fixed a native macOS event-loop wakeup delay so clicks settle in under 15 ms.
+- **Instant navigation & faster macOS response**: Opening Sprints is over 10x faster, navigation hangs are gone, and clicks on macOS respond almost instantly.
 - **Project Intelligence across Overview, Tasks, Decisions & Evolution**: Surfaces drifted facts, top blockers, downstream unlock counts, and plain-language health signals without digging through files.
 - **Automatic background update checks & topbar badge**: Checks silently after launch and every 6 hours, showing a subtle update pill with one-click signed installation when a newer build is ready.
 - **Top-right user profile badge & account menu**: Quickly switch theme, language, keyboard shortcuts, or accounts and sign out from one clean top-right menu.
@@ -31,11 +47,11 @@ Unified Plans, Sprints & Tasks workspaces with instant cold opens, smarter proje
 ### Fixes
 
 - **Automatic AI model recovery & Workspace Inbox alerts**: Detects deprecated or unavailable provider models automatically, switches to a healthy fallback, and notifies Workspace Inbox.
-- **Reliable Truth Verify Now action**: Manual fact verification now clears prior stop-guards, shows live verification progress, and reports clear errors instead of stalling silently.
-- **Roomier agent write limits & automatic plugin upgrade sync**: Relaxed title, detail, anchor, and note limits for coding agents and fixed automatic plugin and harness syncing across app upgrades.
-- **Smaller macOS DMG & macOS 14+ compatibility**: Switched macOS DMG builds to ULFO compression and targeted macOS 14.0+ on both the app and CLI binaries for broad Sonoma/Sequoia compatibility.
-- **Hardened Claude Question Judge prompt template & verdict parser**: Tightened the Question Judge prompt template and verdict parsing so responses stay structured and reliable under varied model outputs.
-- **Sandboxed asset viewer, hardened security & agent hooks, and native macOS notifications**: Isolated asset previews inside a strict sandbox, hardened agent work-gate and stop hooks, and switched macOS desktop alerts to native notifications.
+- **Reliable Verify Now action**: Manual fact verification now resets paused checks, shows live verification progress, and reports clear errors instead of stalling silently.
+- **Roomier note limits & automatic agent integration sync**: Gives coding agents more room for longer titles and notes, and keeps installed agent integrations synced automatically across app updates.
+- **Smaller macOS downloads & macOS 14+ support**: Reduced macOS installer download size and improved compatibility across macOS Sonoma and Sequoia.
+- **More reliable AI decision reviews**: Improved how AI decision reviews handle varied model responses so verdicts stay structured and reliable.
+- **Isolated file previews, stronger agent guardrails, and native macOS notifications**: File previews now run in an isolated sandbox, agent safety checks are stricter, and desktop alerts use native macOS notifications.
 
 ## [v0.1.0-beta.1] - 2026-12-13
 
@@ -47,4 +63,4 @@ Initial Closed Beta desktop release with shared project truth, bounded planning,
 
 - **Shared Project Truth, Plans & Sprints**: Track verified project facts, architectural criteria, decisions, and bounded work plans in one local workspace.
 - **Multi-agent MCP setup & flexible AI engine**: One-click setup for Claude Code, Antigravity, Codex, and Cursor alongside local models, free tiers, or your own API keys.
-- **Signed Ed25519 updates & Closed Beta sign-in**: Cryptographically verified in-app updates and local diagnostics export for beta feedback.
+- **Verified signed updates & Closed Beta sign-in**: Cryptographically verified in-app updates and local diagnostics export for beta feedback.
