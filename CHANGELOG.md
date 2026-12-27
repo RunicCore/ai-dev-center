@@ -1,5 +1,22 @@
 # Changelog
 
+## [v0.1.0-beta.4] - 2026-12-26
+
+**C4 Architecture Map, outcome-verified plans, unified agent coaching, and self-healing AI**
+
+Introduces an interactive two-level C4 Architecture Map with a slide-over inspector, verifies plan outcomes with real proof, closes the agent coaching and upkeep loop, and hardens AI reliability and daily workflow polish.
+
+### Highlights
+
+- **Two-level Architecture Map & slide-over inspector**: Explore your codebase in a free 2D parent-child container layout (with a Layered toggle) powered by OrthoRoute v12, opening at a readable 68%–100% scale cleanly beside the collapsible left quick-nav under a compact 2-row top bar, with two-plane focus routing, static directional chevrons at 0% idle CPU, Direct vs All parity, balanced Isolate view, compact multi-column Standalone packing, clear tinted macOS Liquid Glass floating overlays, flicker-free slide-over Details, automatic monorepo dependency scanning, and queued agent upkeep.
+- **Outcome-verified plans & automatic scorecard audits**: Adds structured outcome checks, sprint checkpoints, and post-close verification so every completed plan and claimed win is backed by real evidence.
+- **Coordinated agent coaching & closed upkeep loop**: Delivers compact, budget-aware agent briefs, scoped close checks, automatic diagram and architecture drift detection, Dictionary trust controls, and one-click Health recovery so coding agents keep project knowledge fresh as they work.
+- **Smarter cost guardrails, self-healing AI & clean Inbox**: Sets a safer $2/day default spend cap, recovers automatically from provider or regional model errors without locking healthy API keys, filters stale tasks out of Inbox, and lets you send coaching tips directly from Ideas.
+
+### Fixes
+
+- **Beta 4 reliability, truthful status & daily workflow polish**: Prevents regional model blocks from locking out working API keys and adds automatic regional geo-block fallback for embeddings, replaces false rate-limit alerts on low billing credit with a clear amber top-bar warning, excludes blocked agent tasks from Overview decision counts, eliminates Map card-click flicker and clipped titles, scrolls Truth Criteria inline, aligns Inbox approval dock buttons with the shared button system, cleans up Daily Digest and Findings wording, auto-hides completed Inbox welcome guides, migrates existing app-bundle agent symlinks cleanly, and caches update checks for instant loads.
+
 ## [v0.1.0-beta.3] - 2026-12-20
 
 **Separate Audits & Feedback, automatic knowledge upkeep, and self-healing AI jobs**
